@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/wksp" mode="merge"/>
+    <filter root="/content/wksp" mode="merge"/>
+    <filter root="/content/dam/wksp" mode="merge">
+        <exclude pattern="/content/dam/wksp(/.*)?"/>
+        <include pattern="/content/dam/wksp/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/wksp/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/wksp" mode="merge"/>
+</workspaceFilter>
